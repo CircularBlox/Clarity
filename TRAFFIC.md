@@ -1,11 +1,11 @@
 # clarity traffic
 
-Recorded since 2026-10-03. Updated 2026-11-28.
+Recorded since 2026-10-03. Updated 2026-11-29.
 
 | | All recorded days | Last 14 days |
 | --- | --- | --- |
-| Clones | 766 | 216 |
-| Unique cloners, summed by day | 462 | 143 |
+| Clones | 785 | 214 |
+| Unique cloners, summed by day | 474 | 143 |
 | Views | 17 | 2 |
 | Unique visitors, summed by day | 8 | 2 |
 
