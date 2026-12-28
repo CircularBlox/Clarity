@@ -1,13 +1,13 @@
 # clarity traffic
 
-Recorded since 2026-10-03. Updated 2026-12-26.
+Recorded since 2026-10-03. Updated 2026-12-27.
 
 | | All recorded days | Last 14 days |
 | --- | --- | --- |
-| Clones | 1216 | 214 |
-| Unique cloners, summed by day | 753 | 147 |
-| Views | 21 | 2 |
-| Unique visitors, summed by day | 12 | 2 |
+| Clones | 1244 | 233 |
+| Unique cloners, summed by day | 771 | 159 |
+| Views | 21 | 1 |
+| Unique visitors, summed by day | 12 | 1 |
 
 Unique counts are summed day by day, so someone who cloned on two days counts twice.
 
@@ -15,4 +15,4 @@ Unique counts are summed day by day, so someone who cloned on two days counts tw
 
 | Site | Views | Unique |
 | --- | --- | --- |
-| claudecodeagents.com | 1 | 1 |
+| none yet | | |
